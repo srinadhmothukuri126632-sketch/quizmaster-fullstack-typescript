@@ -1,5 +1,5 @@
 import "dotenv/config";
-import connectDB from "./config/database";
+import connectDB from "./config/database.js";
 import express from "express";
 import cors from "cors";
 import path from "node:path";
